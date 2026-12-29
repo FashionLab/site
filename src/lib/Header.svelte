@@ -1,4 +1,6 @@
 <script>
+	import { resolve } from '$app/paths';
+
 	/**
 	 * @type {number}
 	 */
@@ -15,7 +17,7 @@
 			<div class="flex space-x-7">
 				<div>
 					<!-- Website Logo -->
-					<a href="/" class="flex items-center py-4 px-2">
+					<a href={resolve('/')} class="flex items-center py-4 px-2">
 						<img src="/favicon.png" alt="Logo" class="h-4 w-4 mr-2" />
 						<span
 							class="tracking-widest leading-tight font-normal text-lg"
@@ -77,7 +79,10 @@
 	<div class="hidden mobile-menu bg-dark">
 		<ul class="">
 			<li class="active">
-				<a href="/" class="block text-sm px-2 py-4 text-white bg-neutral-500 font-semibold">Home</a>
+				<a
+					href={resolve('/')}
+					class="block text-sm px-2 py-4 text-white bg-neutral-500 font-semibold">Home</a
+				>
 			</li>
 			<li>
 				<a
